@@ -1,0 +1,4 @@
+a) INSERT INTO customers (customer_id, name, email, postcode, phone, joined_date,referred_by) VALUES ('...', '...', 'vjmm0496@leeds.ac.uk','...');
+INSERT INTO customers (customer_id, name, email, postcode, phone, joined_date,referred_by) VALUES ('...', '...', 'vjmm0496@leeds.ac.uk','...');
+b) INSERT INTO customers (customer_id, name, email, postcode, phone, joined_date,referred_by) VALUES ('...', '...', '','...');
+c) INSERT INTO orders (order_id, customer_id, restaurant_id, driver_id, order_time, status) VALUES ('...', '...', '...','non-existent driver','...');
